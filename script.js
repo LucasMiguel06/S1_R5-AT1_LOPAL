@@ -1,12 +1,10 @@
-let soma = 0;
-
+let numUm;
+let mensagem = "";
+numUm = Number(prompt("digite um numero para fazer a tabuada do 1 ao 10"));
 
 for (let i = 1; i <= 10; i++) {
-
-
-    soma = soma +i
-
-
-alert(soma);
- }
-
+    mensagem = `${mensagem}${i} * ${numUm} = ${i * numUm}
+`;
+    alert(mensagem);
+}
+ 
