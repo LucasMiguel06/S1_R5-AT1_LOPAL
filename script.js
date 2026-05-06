@@ -1,9 +1,7 @@
-let soma = 0
+let mensagem = "";
 
-for (let i = 1; i <= 10; i++) {
-
-    soma += i;
-
-    alert(soma);
+for (let i = 10; i >= 1; i--) {
+mensagem = `${mensagem} ${i}`;
 }
+alert(mensagem);
 
